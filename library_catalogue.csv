@@ -1,0 +1,121 @@
+book_id,title,author,subject,level,copies_available,shelf
+B0001,DBMS for Beginners,Vikram Sen,DBMS,Beginner,2,S1-B
+B0002,Introduction to DBMS,Neha Iyer,DBMS,Beginner,3,S1-B
+B0003,DBMS Made Simple,Arun Das,DBMS,Beginner,4,S1-B
+B0004,First Steps in DBMS,Meera Nair,DBMS,Beginner,0,S1-B
+B0005,DBMS Basics,Karan Bose,DBMS,Beginner,1,S1-B
+B0006,Practical DBMS,Divya Rao,DBMS,Intermediate,2,S1-I
+B0007,DBMS in Practice,Sanjay Pillai,DBMS,Intermediate,3,S1-I
+B0008,Applied DBMS,Ritu Shah,DBMS,Intermediate,0,S1-I
+B0009,DBMS Problem Solving,Imran Ali,DBMS,Intermediate,5,S1-I
+B0010,Working with DBMS,Asha Raman,DBMS,Intermediate,1,S1-I
+B0011,Advanced DBMS,Vikram Sen,DBMS,Advanced,2,S1-A
+B0012,DBMS Internals,Neha Iyer,DBMS,Advanced,0,S1-A
+B0013,Mastering DBMS,Arun Das,DBMS,Advanced,4,S1-A
+B0014,DBMS Design and Optimisation,Meera Nair,DBMS,Advanced,5,S1-A
+B0015,Research Topics in DBMS,Karan Bose,DBMS,Advanced,1,S1-A
+B0016,Python for Beginners,Divya Rao,Python,Beginner,0,S2-B
+B0017,Introduction to Python,Sanjay Pillai,Python,Beginner,3,S2-B
+B0018,Python Made Simple,Ritu Shah,Python,Beginner,4,S2-B
+B0019,First Steps in Python,Imran Ali,Python,Beginner,5,S2-B
+B0020,Python Basics,Asha Raman,Python,Beginner,0,S2-B
+B0021,Practical Python,Vikram Sen,Python,Intermediate,2,S2-I
+B0022,Python in Practice,Neha Iyer,Python,Intermediate,3,S2-I
+B0023,Applied Python,Arun Das,Python,Intermediate,4,S2-I
+B0024,Python Problem Solving,Meera Nair,Python,Intermediate,0,S2-I
+B0025,Working with Python,Karan Bose,Python,Intermediate,1,S2-I
+B0026,Advanced Python,Divya Rao,Python,Advanced,2,S2-A
+B0027,Python Internals,Sanjay Pillai,Python,Advanced,3,S2-A
+B0028,Mastering Python,Ritu Shah,Python,Advanced,0,S2-A
+B0029,Python Design and Optimisation,Imran Ali,Python,Advanced,5,S2-A
+B0030,Research Topics in Python,Asha Raman,Python,Advanced,1,S2-A
+B0031,Operating Systems for Beginners,Vikram Sen,Operating Systems,Beginner,2,S3-B
+B0032,Introduction to Operating Systems,Neha Iyer,Operating Systems,Beginner,0,S3-B
+B0033,Operating Systems Made Simple,Arun Das,Operating Systems,Beginner,4,S3-B
+B0034,First Steps in Operating Systems,Meera Nair,Operating Systems,Beginner,5,S3-B
+B0035,Operating Systems Basics,Karan Bose,Operating Systems,Beginner,1,S3-B
+B0036,Practical Operating Systems,Divya Rao,Operating Systems,Intermediate,0,S3-I
+B0037,Operating Systems in Practice,Sanjay Pillai,Operating Systems,Intermediate,3,S3-I
+B0038,Applied Operating Systems,Ritu Shah,Operating Systems,Intermediate,4,S3-I
+B0039,Operating Systems Problem Solving,Imran Ali,Operating Systems,Intermediate,5,S3-I
+B0040,Working with Operating Systems,Asha Raman,Operating Systems,Intermediate,0,S3-I
+B0041,Advanced Operating Systems,Vikram Sen,Operating Systems,Advanced,2,S3-A
+B0042,Operating Systems Internals,Neha Iyer,Operating Systems,Advanced,3,S3-A
+B0043,Mastering Operating Systems,Arun Das,Operating Systems,Advanced,4,S3-A
+B0044,Operating Systems Design and Optimisation,Meera Nair,Operating Systems,Advanced,0,S3-A
+B0045,Research Topics in Operating Systems,Karan Bose,Operating Systems,Advanced,1,S3-A
+B0046,Computer Networks for Beginners,Divya Rao,Computer Networks,Beginner,2,S4-B
+B0047,Introduction to Computer Networks,Sanjay Pillai,Computer Networks,Beginner,3,S4-B
+B0048,Computer Networks Made Simple,Ritu Shah,Computer Networks,Beginner,0,S4-B
+B0049,First Steps in Computer Networks,Imran Ali,Computer Networks,Beginner,5,S4-B
+B0050,Computer Networks Basics,Asha Raman,Computer Networks,Beginner,1,S4-B
+B0051,Practical Computer Networks,Vikram Sen,Computer Networks,Intermediate,2,S4-I
+B0052,Computer Networks in Practice,Neha Iyer,Computer Networks,Intermediate,0,S4-I
+B0053,Applied Computer Networks,Arun Das,Computer Networks,Intermediate,4,S4-I
+B0054,Computer Networks Problem Solving,Meera Nair,Computer Networks,Intermediate,5,S4-I
+B0055,Working with Computer Networks,Karan Bose,Computer Networks,Intermediate,1,S4-I
+B0056,Advanced Computer Networks,Divya Rao,Computer Networks,Advanced,0,S4-A
+B0057,Computer Networks Internals,Sanjay Pillai,Computer Networks,Advanced,3,S4-A
+B0058,Mastering Computer Networks,Ritu Shah,Computer Networks,Advanced,4,S4-A
+B0059,Computer Networks Design and Optimisation,Imran Ali,Computer Networks,Advanced,5,S4-A
+B0060,Research Topics in Computer Networks,Asha Raman,Computer Networks,Advanced,0,S4-A
+B0061,Digital Electronics for Beginners,Vikram Sen,Digital Electronics,Beginner,2,S5-B
+B0062,Introduction to Digital Electronics,Neha Iyer,Digital Electronics,Beginner,3,S5-B
+B0063,Digital Electronics Made Simple,Arun Das,Digital Electronics,Beginner,4,S5-B
+B0064,First Steps in Digital Electronics,Meera Nair,Digital Electronics,Beginner,0,S5-B
+B0065,Digital Electronics Basics,Karan Bose,Digital Electronics,Beginner,1,S5-B
+B0066,Practical Digital Electronics,Divya Rao,Digital Electronics,Intermediate,2,S5-I
+B0067,Digital Electronics in Practice,Sanjay Pillai,Digital Electronics,Intermediate,3,S5-I
+B0068,Applied Digital Electronics,Ritu Shah,Digital Electronics,Intermediate,0,S5-I
+B0069,Digital Electronics Problem Solving,Imran Ali,Digital Electronics,Intermediate,5,S5-I
+B0070,Working with Digital Electronics,Asha Raman,Digital Electronics,Intermediate,1,S5-I
+B0071,Advanced Digital Electronics,Vikram Sen,Digital Electronics,Advanced,2,S5-A
+B0072,Digital Electronics Internals,Neha Iyer,Digital Electronics,Advanced,0,S5-A
+B0073,Mastering Digital Electronics,Arun Das,Digital Electronics,Advanced,4,S5-A
+B0074,Digital Electronics Design and Optimisation,Meera Nair,Digital Electronics,Advanced,5,S5-A
+B0075,Research Topics in Digital Electronics,Karan Bose,Digital Electronics,Advanced,1,S5-A
+B0076,Power Systems for Beginners,Divya Rao,Power Systems,Beginner,0,S6-B
+B0077,Introduction to Power Systems,Sanjay Pillai,Power Systems,Beginner,3,S6-B
+B0078,Power Systems Made Simple,Ritu Shah,Power Systems,Beginner,4,S6-B
+B0079,First Steps in Power Systems,Imran Ali,Power Systems,Beginner,5,S6-B
+B0080,Power Systems Basics,Asha Raman,Power Systems,Beginner,0,S6-B
+B0081,Practical Power Systems,Vikram Sen,Power Systems,Intermediate,2,S6-I
+B0082,Power Systems in Practice,Neha Iyer,Power Systems,Intermediate,3,S6-I
+B0083,Applied Power Systems,Arun Das,Power Systems,Intermediate,4,S6-I
+B0084,Power Systems Problem Solving,Meera Nair,Power Systems,Intermediate,0,S6-I
+B0085,Working with Power Systems,Karan Bose,Power Systems,Intermediate,1,S6-I
+B0086,Advanced Power Systems,Divya Rao,Power Systems,Advanced,2,S6-A
+B0087,Power Systems Internals,Sanjay Pillai,Power Systems,Advanced,3,S6-A
+B0088,Mastering Power Systems,Ritu Shah,Power Systems,Advanced,0,S6-A
+B0089,Power Systems Design and Optimisation,Imran Ali,Power Systems,Advanced,5,S6-A
+B0090,Research Topics in Power Systems,Asha Raman,Power Systems,Advanced,1,S6-A
+B0091,Control Systems for Beginners,Vikram Sen,Control Systems,Beginner,2,S7-B
+B0092,Introduction to Control Systems,Neha Iyer,Control Systems,Beginner,0,S7-B
+B0093,Control Systems Made Simple,Arun Das,Control Systems,Beginner,4,S7-B
+B0094,First Steps in Control Systems,Meera Nair,Control Systems,Beginner,5,S7-B
+B0095,Control Systems Basics,Karan Bose,Control Systems,Beginner,1,S7-B
+B0096,Practical Control Systems,Divya Rao,Control Systems,Intermediate,0,S7-I
+B0097,Control Systems in Practice,Sanjay Pillai,Control Systems,Intermediate,3,S7-I
+B0098,Applied Control Systems,Ritu Shah,Control Systems,Intermediate,4,S7-I
+B0099,Control Systems Problem Solving,Imran Ali,Control Systems,Intermediate,5,S7-I
+B0100,Working with Control Systems,Asha Raman,Control Systems,Intermediate,0,S7-I
+B0101,Advanced Control Systems,Vikram Sen,Control Systems,Advanced,2,S7-A
+B0102,Control Systems Internals,Neha Iyer,Control Systems,Advanced,3,S7-A
+B0103,Mastering Control Systems,Arun Das,Control Systems,Advanced,4,S7-A
+B0104,Control Systems Design and Optimisation,Meera Nair,Control Systems,Advanced,0,S7-A
+B0105,Research Topics in Control Systems,Karan Bose,Control Systems,Advanced,1,S7-A
+B0106,Mathematics for Beginners,Divya Rao,Mathematics,Beginner,2,S8-B
+B0107,Introduction to Mathematics,Sanjay Pillai,Mathematics,Beginner,3,S8-B
+B0108,Mathematics Made Simple,Ritu Shah,Mathematics,Beginner,0,S8-B
+B0109,First Steps in Mathematics,Imran Ali,Mathematics,Beginner,5,S8-B
+B0110,Mathematics Basics,Asha Raman,Mathematics,Beginner,1,S8-B
+B0111,Practical Mathematics,Vikram Sen,Mathematics,Intermediate,2,S8-I
+B0112,Mathematics in Practice,Neha Iyer,Mathematics,Intermediate,0,S8-I
+B0113,Applied Mathematics,Arun Das,Mathematics,Intermediate,4,S8-I
+B0114,Mathematics Problem Solving,Meera Nair,Mathematics,Intermediate,5,S8-I
+B0115,Working with Mathematics,Karan Bose,Mathematics,Intermediate,1,S8-I
+B0116,Advanced Mathematics,Divya Rao,Mathematics,Advanced,0,S8-A
+B0117,Mathematics Internals,Sanjay Pillai,Mathematics,Advanced,3,S8-A
+B0118,Mastering Mathematics,Ritu Shah,Mathematics,Advanced,4,S8-A
+B0119,Mathematics Design and Optimisation,Imran Ali,Mathematics,Advanced,5,S8-A
+B0120,Research Topics in Mathematics,Asha Raman,Mathematics,Advanced,0,S8-A
